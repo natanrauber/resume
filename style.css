@@ -86,7 +86,7 @@ body {
   border-bottom: 1px solid #90b0fa; */
 }
 
-.sectionTitle h1 {
+.sectionTitle h2 {
   font-family: "Times New Roman", Times, serif, "Rokkitt", Helvetica, Arial,
     sans-serif;
   font-size: 1.7em;
@@ -99,12 +99,14 @@ body {
   text-align: justify;
 }
 
-.sectionContent h1 {
+.sectionContent h3 {
   font-family: "Times New Roman", Times, serif, "Rokkitt", Helvetica, Arial,
     sans-serif;
   font-size: 1.3em;
   margin-bottom: 10px;
   font-weight: bold;
+  /* Was previously supplied by the h1 rule in the h1, p, ul group above. */
+  color: #555;
 }
 
 @media all and (max-width: 601px) {
