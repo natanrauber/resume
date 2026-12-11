@@ -108,6 +108,12 @@ body {
 }
 
 @media all and (max-width: 601px) {
+  .body {
+    width: 92%;
+  }
+  #mainArea {
+    padding: 0 12px;
+  }
   .sectionTitle,
   .sectionContent {
     float: none;
